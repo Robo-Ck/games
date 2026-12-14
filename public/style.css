@@ -1,0 +1,79 @@
+body { 
+    font-family: sans-serif; 
+    max-width: 640px; 
+    margin: 30px auto; 
+    padding: 0 15px; 
+    background: #f4f7fb; 
+}
+.stats { 
+    display: flex; 
+    gap: 10px; 
+}
+.card { 
+    flex: 1; 
+    background: #3b82f6; 
+    color: white; 
+    text-align: center; 
+    padding: 12px; 
+    border-radius: 12px; 
+}
+.card b { 
+    display: block; 
+    font-size: 28px; 
+}
+.bar { 
+    background: #8b5cf6; 
+    color: white; 
+    padding: 4px 8px; 
+    margin: 4px 0; 
+    border-radius: 6px; 
+    white-space: nowrap; 
+}
+.form { 
+    display: flex; 
+    flex-wrap: wrap; 
+    gap: 8px; 
+}
+.form input, .form select, .form button, .search { 
+    padding: 8px; 
+    font-size: 16px; 
+}
+button { 
+    background: #3b82f6; 
+    color: white; 
+    border: none; 
+    border-radius: 8px; 
+}
+botton:hover { 
+    background: #2563eb; 
+    cursor: pointer;
+}
+.search { 
+    width: 100%; 
+    box-sizing: border-box; 
+    margin-bottom: 8px; 
+}
+#message { 
+    color: #dc2626; 
+    min-height: 20px; 
+}
+ul { 
+    list-style: none;
+    padding: 0;
+    }
+li { 
+    background: white; 
+    padding: 10px; 
+    margin-bottom: 6px; 
+    border-radius: 8px; 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    gap: 8px; 
+}
+li.done .name { 
+    text-decoration: line-through; 
+    color: #888; 
+}
+li small { color: #666; }
+li button { cursor: pointer; }
