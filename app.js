@@ -11,7 +11,7 @@ const types = {
     '.js': 'text/javascript; charset=UTF-8'
 };
 
-function sendJSON(res, data, status = 200) {
+function sendJson(res, data, status = 200) {
     res.writeHead(status, { 'Content-Type': 'application/json; charset=UTF-8' });
     res.end(JSON.stringify(data));
 }
